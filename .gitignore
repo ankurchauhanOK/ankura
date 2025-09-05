@@ -1,0 +1,13 @@
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Node (if added later)
+node_modules/
+.dist/
+.vercel/
+.next/
+out/
+
